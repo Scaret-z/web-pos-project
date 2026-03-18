@@ -21,6 +21,8 @@
       <p>Total: ${{ total }}</p>
       <button @click="checkout">Checkout</button>
     </div>
+    <!-- เพิ่มปุ่มใหม่ -->
+    <button @click="newButtonAction">New Button</button>
   </div>
 </template>
  
@@ -65,6 +67,9 @@ export default {
       alert(`Total amount: $${this.total}`);
       this.cart = [];
     },
+    newButtonAction() {
+      alert('New Button Clicked!');
+    },
   },
 };
 </script>
@@ -84,4 +89,4 @@ export default {
 button {
   margin-left: 10px;
 }
-</style>  
+</style>
